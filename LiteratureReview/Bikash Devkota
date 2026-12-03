@@ -1,1 +1,88 @@
 
+# Literature Review
+
+## Research Topic
+Internet of Things (IoT) and Smart Healthcare:
+How Can Cybersecurity Be Used in Smart Healthcare Systems?
+
+## 1. Introduction
+
+The Internet of Things (IoT) is becoming an important technology
+in modern healthcare. It allows medical devices, wearable sensors
+and healthcare applications to collect and exchange patient
+information through connected networks.
+
+Although IoT improves patient monitoring and healthcare services,
+it also creates cybersecurity risks such as unauthorised access,
+data theft, cyberattacks and privacy breaches.
+
+This literature review examines existing research on IoT
+cybersecurity in smart healthcare systems and identifies the
+security challenges, findings and research gaps.
+
+## 2. Literature matrix
+uploading picture 
+ |
+
+## 3. Common Research Themes
+
+The following themes were identified from the selected research papers:
+
+1. Patient data confidentiality and privacy.
+2. Authentication and access control.
+3. Cyberattack detection and prevention.
+4. Data integrity and secure communication.
+5. Patient safety and system availability.
+6. Security requirements for IoT devices.
+
+## 4. Research Gaps
+
+The literature review identifies several challenges:
+
+- Weak authentication mechanisms in connected medical devices.
+- Risk of patient information exposure.
+- Limited IoMT-specific datasets for intrusion detection.
+- Difficulty detecting new and sophisticated cyberattacks.
+- Vulnerabilities caused by outdated medical device software.
+- Need for better integration of cybersecurity and patient safety.
+
+## 5. Proposed Research Direction
+
+Our research will investigate how cybersecurity technologies
+can improve the security of smart healthcare systems.
+
+The proposed security approach will consider:
+
+- Strong authentication and access control.
+- Encryption of patient information.
+- AI-based intrusion detection.
+- Secure communication between IoT devices.
+- Regular security updates and vulnerability assessments.
+- Data backup and incident response procedures.
+
+## 6. Conclusion
+
+The reviewed literature demonstrates that cybersecurity
+is essential for the safe operation of IoT-based healthcare systems.
+
+Security mechanisms such as encryption, authentication,
+access control and intrusion detection can help protect patient
+information and connected medical devices.
+
+Our research aims to understand how these cybersecurity
+approaches can be integrated to improve data privacy,
+system reliability and patient safety.
+
+## 7. References
+
+1. Security in IoMT-driven smart healthcare: A comprehensive
+review and open challenges (2022).
+https://doi.org/10.1002/spy2.235
+
+2. Ensuring patient safety in IoMT: A systematic literature
+review of behavior-based intrusion detection systems (2024).
+https://doi.org/10.1016/j.iot.2024.101420
+
+3. Securing the future of IoT-healthcare systems:
+A meta-synthesis of mandatory security requirements (2024).
+https://doi.org/10.1016/j.ijmedinf.2024.105379
