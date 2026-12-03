@@ -45,7 +45,7 @@ These devices can send patient data to doctors, nurses, hospitals, or cloud
 platforms in real time. IoT healthcare can improve patient monitoring, support
 early diagnosis, reduce hospital visits, and improve healthcare efficiency.
 However, because these systems handle sensitive health information, they need
-strong cybersecurity protection. [33][43][45]
+strong cybersecurity protection. 
 
 ### Cybersecurity threats in IoT healthcare
 
@@ -58,7 +58,7 @@ Cybercriminals may try to access patient records, change medical data, take
 control of medical devices, or interrupt healthcare services. These threats
 can affect patient privacy, data accuracy, and patient safety. Therefore,
 smart healthcare systems must protect not only data but also connected medical
-devices and communication networks. [31][33][34]
+devices and communication networks. 
 
 ### Authentication and access control
 
@@ -71,8 +71,7 @@ Common authentication methods include passwords, multi-factor authentication,
 biometric authentication, digital certificates, and role-based access control.
 However, many IoT medical devices have limited memory, processing power, and
 battery capacity. Therefore, authentication methods must be strong but also
-lightweight and efficient. [33][43][50]
-
+lightweight and efficient.
 ### Encryption and secure communication
 
 Encryption protects patient data while it is stored, transmitted, or processed.
@@ -85,7 +84,7 @@ Secure communication also helps protect data integrity. This means that health
 information cannot be changed or tampered with during transmission. Secure
 network design, firewalls, secure gateways, and intrusion detection systems
 can further protect communication between IoT healthcare devices and healthcare
-systems. [33][43]
+systems. 
 
 ### Blockchain for secure data sharing
 
@@ -98,7 +97,7 @@ failure.
 Blockchain can support secure sharing of electronic health records and remote
 health-monitoring data. It can also help ensure that medical records have not
 been changed. However, blockchain may not be suitable for every IoT healthcare
-device because it can require significant computing power, storage, and energy. [49][53]
+device because it can require significant computing power, storage, and energy. 
 
 ### Artificial intelligence for cybersecurity
 
@@ -111,7 +110,7 @@ For example, an intrusion detection system can detect unusual data traffic,
 unauthorised access attempts, or abnormal behaviour from a medical device.
 This can help healthcare providers respond quickly before an attack causes
 serious harm. However, AI-based systems need good-quality datasets and must
-be tested in real healthcare environments. [31][54][58]
+be tested in real healthcare environments.
 
 ### Human and organisational cybersecurity
 
@@ -123,7 +122,7 @@ Healthcare workers must understand how to create strong passwords, recognise
 phishing emails, avoid unsafe links, and report suspicious activity.
 Hospitals and healthcare organisations should also have clear cybersecurity
 policies, regular system updates, backup plans, and incident-response
-procedures. [34]
+procedures.
 
 ## Common Themes
 
@@ -171,46 +170,10 @@ procedures. [34]
 - Patient privacy, informed consent, and regulatory compliance remain major
   challenges in smart healthcare systems.
 - Healthcare staff awareness and cybersecurity training require further
-  investigation. [33][34][43][53]
+  investigation. 
 
 ## Literature Map
-
-```text
-                         IoT-Based Smart Healthcare Systems
-                                        |
-        -------------------------------------------------
-        |                       |                       |
-  IoT medical devices     Communication networks     Cloud / healthcare systems
-        |                       |                       |
-  Wearables, sensors,     Data transmission,        Electronic health records,
-  remote monitoring       gateways, cloud links     patient information
-        |                       |                       |
-        ------------------------|-----------------------
-                                        |
-                            Cybersecurity threats
-                                        |
-        -------------------------------------------------
-        |                       |                       |
-  Unauthorised access     Data breaches / tampering   Denial-of-service attacks
-        |                       |                       |
-        ------------------------|-----------------------
-                                        |
-                          Cybersecurity countermeasures
-                                        |
-        -------------------------------------------------
-        |               |               |               |
-  Authentication   Encryption      Access control   AI-based intrusion detection
-        |               |               |               |
-        ------------------------|-----------------------
-                                        |
-                        Secure and privacy-preserving
-                            smart healthcare
-                                        |
-                                  Research gap:
-              Lightweight, scalable, and practical cybersecurity
-              solutions for resource-constrained IoMT devices
-```
-
+uploading impage
 ## Conclusion
 
 IoT technology improves smart healthcare by enabling real-time monitoring,
